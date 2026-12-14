@@ -12,7 +12,7 @@
 
 The predecessor admits only the full 129-cycle type. For 130 letters the shorter length of a two-cycle term belongs to `{44,46,48,50,52,54}`, and the other length is its complement to 130. Distinct shorter and longer lengths make the number of unordered supports exactly the binomial coefficient `choose(130,a)`.
 
-An independent [exact rational script](certificates/check_arithmetic.py) computes the Eulerian coefficients from the alternating binomial formula and verifies the four displayed signs. The Lean verifier computes the coefficients via the existing Eulerian recurrence and checks integer Horner values and derivatives with the kernel. The conclusion is a pairwise obstruction. The additional individual splitting in this version is verified below.
+An independent [exact rational script](certificates/two-cycle-130/check_arithmetic.py) computes the Eulerian coefficients from the alternating binomial formula and verifies the four displayed signs. The Lean verifier computes the coefficients via the existing Eulerian recurrence and checks integer Horner values and derivatives with the kernel. The conclusion is a pairwise obstruction. The additional individual splitting in this version is verified below.
 
 ## Individual splitting and multiplicities
 

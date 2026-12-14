@@ -1,5 +1,7 @@
 # Cycle selection and the real zeros of excedance polynomials
 
+**Script path correction (v1.2.0, 2026-12-14).** The archived statement map omits the directory `two-cycle-130`. From the repository root, run `python3 -I adjacent-129-130/formal/certificates/two-cycle-130/check_arithmetic.py` with Python 3.10 or later. The [script](adjacent-129-130/formal/certificates/two-cycle-130/check_arithmetic.py) is unchanged.
+
 At sizes **129 and 130**, one fixed set of allowed cycle lengths produces two strict-excedance polynomials with only simple real roots whose roots fail to interlace. The set includes every length from 87 onward and the even lengths in 44–54 and 76–86. The four-page paper gives the rational sign obstruction and all contributing cycle types. [Theorem 3.1](adjacent-129-130/paper/main.pdf) · [Lean proof, certificates and reproduction](adjacent-129-130/)
 
 ## Fixed-size cycle selection
